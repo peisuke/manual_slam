@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+
+# uv
+.python-version
+uv.lock
+
+# Backup directory
+bak/
+
+# Generated data files
+slam_poses_*.json
+constraints_with_cov.json
+loop_constraints.json
+
+# Generated images
+*.png
